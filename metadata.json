@@ -1,0 +1,6 @@
+{
+  "name": "gymtracker — Personal Gym & Fitness Tracker",
+  "description": "A modern full-stack personal gym and fitness tracker for managing workouts, timers, daily activity, nutrition, performance records, workout planning, and analytics without login.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
